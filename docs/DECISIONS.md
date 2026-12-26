@@ -14,6 +14,17 @@ The principle is recorded in the vault, in
 (open on 2026-12-26). That note still lists the technical implementation as
 open. The decisions below answer it.
 
+Michael's request (2026-12-26, in "Aureka Systems e.U."):
+
+> Vermerken wir bitte zur Philosophie und all unseren Projekten, dass Kunden
+> jederzeit über eine Feedback Form Probleme melden und den Status dieser
+> einsehen können. Ggf. über GitHub issues oder ein angebundenes tracking
+> system, das damit synchronisiert.
+
+Open question from that project: the vault note on Aureka Photos still says
+"Status-Page statt Support-Tickets" for the Alpine package. This conflicts with
+the principle. Michael has not yet said whether to change it.
+
 ## Decided by Michael (2026-12-26)
 
 | Topic | Decision |
