@@ -40,6 +40,7 @@ export class GitHubApi implements GitHub {
       method: body ? 'POST' : 'GET',
       headers: {
         accept: 'application/vnd.github+json',
+        ...(body && { 'content-type': 'application/json' }),
         authorization: `Bearer ${this.#token}`,
         'user-agent': 'axion',
         'x-github-api-version': '2022-11-28',

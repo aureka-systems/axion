@@ -132,8 +132,8 @@ export class Feedback {
     const started = now();
     if (product.synced_at !== null && started - product.synced_at < ISSUE_CACHE_SECONDS) return;
     try {
-      // One minute of overlap, in case the clocks differ.
-      const since = product.synced_at === null ? null : product.synced_at - 60;
+      // GitHub's list lags a few seconds behind, so ask for some overlap.
+      const since = product.synced_at === null ? null : product.synced_at - 300;
       this.#store.saveIssues(product.id, await this.#github.listIssues(product.repo, since), started);
     } catch (error) {
       console.error(`Could not refresh ${product.repo}: ${(error as Error).message}`);

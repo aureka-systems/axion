@@ -23,7 +23,7 @@ and all data is gone after stopping.
 With real issues in a test repository:
 
 ```sh
-npm run product -- axion-test "Axion Test" <owner>/axion-test public
+npm run product -- axion-test "Axion Test" aureka-systems/axion-test public
 GITHUB_TOKEN=... npm start
 ```
 
