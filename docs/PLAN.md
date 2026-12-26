@@ -2,16 +2,21 @@
 
 ## Flow
 
-1. The customer signs in with an email link and picks the product.
-2. Matching open issues are shown. "This affects me too" links the customer to
-   an existing issue.
-3. Otherwise the customer fills in the form and sees exactly which part will be
-   published before sending it.
-4. We approve with one click: publish, link as duplicate, decline, or handle
-   internally (for example security problems).
-5. The issue is created in the product's repository and the customer gets the
-   link.
-6. "My reports" shows the status from GitHub.
+1. The customer opens the form from a link in the product, which fills in
+   product and version. Required are only a description and an email address. An
+   invisible captcha runs on our own server.
+2. A link in an email confirms the address. Only then does the report count. The
+   same link shows its status later.
+3. We get an email with a link to approve: publish, link as duplicate, decline,
+   or handle internally (for example security problems). Title and text can be
+   edited first.
+4. The issue is created in the product's repository and the customer gets an
+   email.
+5. Known problems are listed per product for everyone. "This affects me too"
+   links the customer to an existing issue.
+6. Signing in is optional and works with an email link. "My reports" shows all
+   reports from that address and their status from GitHub. Of other customers'
+   duplicates only the number is visible.
 
 ## What the customer is told
 
@@ -31,18 +36,19 @@ link.
 
 ## Phases
 
-1. Prototype with test data against a test repository.
+1. Prototype with test data against a test repository. Built, except for the
+   email with the version ("Fixed from version X").
 2. Launch with aureka.at. Needs a server, backups, a privacy policy and a
    security review.
 3. Further products, each added as a repository.
 
 ## Open decisions
 
-- Public and private fields. Proposal: product, title, description and version
-  are public; email address, account data and a "for Aureka only" field are
-  private.
 - Customer-facing name. Proposal: Aureka Support.
 - Server. Proposal: a small dedicated server in the EU, not Blossom.
 - Address. Proposal: support.aureka.at.
 - Retention. Proposal: 12 months after a report is closed.
-- Technology stack.
+- Language. The pages are only in German so far.
+- Access to several GitHub accounts, for example for the Obsidian plugins in
+  `committed-sins`. The database allows it, but a token usually covers one
+  account. A GitHub App would solve this.

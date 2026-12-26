@@ -37,10 +37,27 @@ the principle. Michael has not yet said whether to change it.
 | Outcome | Customer gets an email: cancelled, or fixed from which version |
 | Effort | As few manual steps as possible |
 | Name | Axion, as its own project |
+| Reporting | Without signing in, with email address and captcha |
+| Signing in | Optional. Shows the customer's own reports, including duplicates |
+| Top priority | Hardly any effort for the customer, so that they do report |
+| Database | SQLite, normalised |
+| Private details | In the same table as the report, but never shown publicly |
+| Upgrades | A short interruption is fine, see [DATABASE.md](DATABASE.md) |
 
 Everything else in [PLAN.md](PLAN.md) is a proposal, including the list there
-under "Open decisions". Michael wants to work out the public and private fields
-in more detail.
+under "Open decisions".
+
+## Chosen for the prototype
+
+- **TypeScript on Node.js without runtime dependencies.** SQLite is built in, so
+  there is little to update. The SQLite module is still marked experimental in
+  Node.js 22.
+- **The captcha is a computing task** the browser solves in the background. It
+  slows down bots without a puzzle or a third party, but does not stop a
+  determined attacker. At most five emails an hour go to one address.
+- **Links in emails open a page that confirms by itself** instead of confirming
+  directly, because some mail programs fetch links on their own. For the same
+  reason the approval email has one link to a page with the choices.
 
 ## Alternatives considered
 
