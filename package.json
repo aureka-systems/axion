@@ -1,0 +1,21 @@
+{
+  "name": "axion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Customer feedback for all Aureka products",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node --disable-warning=ExperimentalWarning src/demo.ts",
+    "start": "node --disable-warning=ExperimentalWarning src/main.ts",
+    "product": "node --disable-warning=ExperimentalWarning src/add-product.ts",
+    "typecheck": "tsc",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
