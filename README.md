@@ -16,3 +16,8 @@ and [docs/DECISIONS.md](docs/DECISIONS.md).
 - **Private by design.** Public and private details are separate fields.
   Customer data never goes into an issue.
 - **Small on purpose.** No attachments, chat or inbound email for now.
+
+## License
+
+Axion is licensed under the GNU Affero General Public License, version 3 only
+(`AGPL-3.0-only`). See [LICENSE](LICENSE).
