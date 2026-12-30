@@ -1,8 +1,6 @@
 # Axion
 
-Customer feedback system for all Aureka products. Read
-[docs/PLAN.md](docs/PLAN.md) and [docs/DECISIONS.md](docs/DECISIONS.md) before
-working on it.
+Customer feedback system for all Aureka products.
 
 - Customer data and private details never go into a GitHub issue, a log or a
   test fixture.
