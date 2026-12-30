@@ -40,7 +40,7 @@ in Node.js, there is no build step and there are no runtime dependencies.
 | `src/feedback.ts` | What customers and the approver can do |
 | `src/server.ts`, `src/pages.ts` | Routes and pages |
 | `src/store.ts` | All database queries |
-| `src/db.ts`, `migrations/` | Opening and upgrading the database, see [docs/DATABASE.md](docs/DATABASE.md) |
+| `src/db.ts`, `migrations/` | Opening and upgrading the database |
 
 ## Principles
 
