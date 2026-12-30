@@ -5,8 +5,7 @@ form and get a GitHub issue with its status back. GitHub is the hub;
 private details stay on our own server.
 
 **Status:** prototype for test data. It has no mail server and only runs on your
-own computer. See [docs/PLAN.md](docs/PLAN.md) and
-[docs/DECISIONS.md](docs/DECISIONS.md).
+own computer.
 
 ## Try it
 
@@ -23,7 +22,7 @@ and all data is gone after stopping.
 With real issues in a test repository:
 
 ```sh
-npm run product -- axion-test "Axion Test" aureka-systems/axion-test public
+npm run product -- <slug> "<name>" <owner>/<repo> public
 GITHUB_TOKEN=... npm start
 ```
 
