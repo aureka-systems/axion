@@ -4,8 +4,7 @@ Customer feedback for all Aureka products. Customers sign in, report a problem
 through a form, and get a GitHub issue with its status back. GitHub is the hub;
 private details stay on our own server.
 
-**Status:** planning. Nothing is built yet. See [docs/PLAN.md](docs/PLAN.md)
-and [docs/DECISIONS.md](docs/DECISIONS.md).
+**Status:** planning. Nothing is built yet.
 
 ## Principles
 
